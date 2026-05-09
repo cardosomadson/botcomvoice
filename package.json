@@ -1,0 +1,14 @@
+{
+  "name": "jarvis",
+  "version": "1.0.0",
+  "description": "Assistente pessoal local com IA",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "web": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
